@@ -1,0 +1,1250 @@
+[
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 0,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 65786,
+      "ber": 0.15813942307692308,
+      "ber_ci95": [
+        0.1570338102008476,
+        0.15925134956454634
+      ],
+      "evm_percent": 100.01456446067634,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -6.2285163142454145,
+      "cp_sufficient": true,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 4,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 23343,
+      "ber": 0.05611298076923077,
+      "ber_ci95": [
+        0.05541772330203596,
+        0.056816436111230946
+      ],
+      "evm_percent": 63.10492400145144,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -10.228516314245418,
+      "cp_sufficient": true,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 8,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 2493,
+      "ber": 0.005992788461538462,
+      "ber_ci95": [
+        0.0057627703191526145,
+        0.006231930117561088
+      ],
+      "evm_percent": 39.81651527158021,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -14.228516314245416,
+      "cp_sufficient": true,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 12,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 15,
+      "ber": 3.605769230769231e-05,
+      "ber_ci95": [
+        2.185249685535006e-05,
+        5.9496412573035646e-05
+      ],
+      "evm_percent": 25.122522742211313,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -18.228516314245415,
+      "cp_sufficient": true,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 16,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 15.851240236068909,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -22.228516314245418,
+      "cp_sufficient": true,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 20,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 10.001456446067632,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -26.22851631424542,
+      "cp_sufficient": true,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 24,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 6.310492400145145,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -30.228516314245425,
+      "cp_sufficient": true,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK AWGN / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "awgn",
+      "equalizer": "perfect",
+      "snr_db": 28,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 3.981651527158022,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -34.22851631424543,
+      "cp_sufficient": true,
+      "sample_snr_db": 27.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 0,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 94607,
+      "ber": 0.22742067307692307,
+      "ber_ci95": [
+        0.22614943255020506,
+        0.2286969477026344
+      ],
+      "evm_percent": 361.07218736216345,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -6.359699347564626,
+      "cp_sufficient": true,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 4,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 54135,
+      "ber": 0.13013221153846155,
+      "ber_ci95": [
+        0.12911322689103488,
+        0.13115802704530288
+      ],
+      "evm_percent": 297.83530620660275,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -10.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 8,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 24776,
+      "ber": 0.059557692307692305,
+      "ber_ci95": [
+        0.05884257318639874,
+        0.06028094568554446
+      ],
+      "evm_percent": 87.90264853015034,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -14.359699347564627,
+      "cp_sufficient": true,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 12,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 8584,
+      "ber": 0.020634615384615383,
+      "ber_ci95": [
+        0.020207032946468098,
+        0.021071050925554266
+      ],
+      "evm_percent": 47.13377913753671,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -18.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 16,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 1597,
+      "ber": 0.0038389423076923075,
+      "ber_ci95": [
+        0.0036555494118954896,
+        0.004031498495178323
+      ],
+      "evm_percent": 28.635365743971718,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -22.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 20,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 142,
+      "ber": 0.00034134615384615383,
+      "ber_ci95": [
+        0.0002896372063973654,
+        0.0004022829879241741
+      ],
+      "evm_percent": 17.872971316063882,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -26.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 24,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 3,
+      "ber": 7.211538461538461e-06,
+      "ber_ci95": [
+        2.4525768283337753e-06,
+        2.1204557649517697e-05
+      ],
+      "evm_percent": 11.244300414787118,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -30.35969934756462,
+      "cp_sufficient": true,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / training",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 28,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 7.091647952603678,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -34.359699347564614,
+      "cp_sufficient": true,
+      "sample_snr_db": 27.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 0,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 81524,
+      "ber": 0.19597115384615385,
+      "ber_ci95": [
+        0.19476772474834333,
+        0.19718019786467625
+      ],
+      "evm_percent": 161.31265331123097,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -6.359699347564626,
+      "cp_sufficient": true,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 4,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 45712,
+      "ber": 0.10988461538461539,
+      "ber_ci95": [
+        0.10893784467320705,
+        0.11083859089576822
+      ],
+      "evm_percent": 101.78140336430835,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -10.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 8,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 20610,
+      "ber": 0.04954326923076923,
+      "ber_ci95": [
+        0.04888800207471716,
+        0.05020685559356558
+      ],
+      "evm_percent": 64.2197239842114,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -14.359699347564627,
+      "cp_sufficient": true,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 12,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 6750,
+      "ber": 0.01622596153846154,
+      "ber_ci95": [
+        0.01584647257145213,
+        0.016614385028963598
+      ],
+      "evm_percent": 40.51990650832901,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -18.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 16,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 1331,
+      "ber": 0.0031995192307692306,
+      "ber_ci95": [
+        0.0030324341660833637,
+        0.003375779396253608
+      ],
+      "evm_percent": 25.566332609080966,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -22.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 20,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 134,
+      "ber": 0.0003221153846153846,
+      "ber_ci95": [
+        0.00027200467669034184,
+        0.0003814543343308416
+      ],
+      "evm_percent": 16.1312653311231,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -26.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 24,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 3,
+      "ber": 7.211538461538461e-06,
+      "ber_ci95": [
+        2.4525768283337753e-06,
+        2.1204557649517697e-05
+      ],
+      "evm_percent": 10.178140336430836,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -30.35969934756462,
+      "cp_sufficient": true,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / perfect",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "perfect",
+      "snr_db": 28,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 0,
+      "ber": 0.0,
+      "ber_ci95": [
+        0,
+        9.23419074021792e-06
+      ],
+      "evm_percent": 6.421972398421142,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -34.359699347564614,
+      "cp_sufficient": true,
+      "sample_snr_db": 27.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 0,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 297991,
+      "ber": 0.7163245192307692,
+      "ber_ci95": [
+        0.7149526947484365,
+        0.7176923485493573
+      ],
+      "evm_percent": 210.91709791471652,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -6.359699347564626,
+      "cp_sufficient": true,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 4,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 317945,
+      "ber": 0.7642908653846154,
+      "ber_ci95": [
+        0.7629986386328991,
+        0.7655782111118081
+      ],
+      "evm_percent": 196.19997583444598,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -10.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 8,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 328265,
+      "ber": 0.7890985576923077,
+      "ber_ci95": [
+        0.787856218855214,
+        0.7903355573469527
+      ],
+      "evm_percent": 190.04185991254286,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -14.359699347564627,
+      "cp_sufficient": true,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 12,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 330773,
+      "ber": 0.7951274038461539,
+      "ber_ci95": [
+        0.7938981976846957,
+        0.7963511594821326
+      ],
+      "evm_percent": 187.54539641233376,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -18.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 16,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 331614,
+      "ber": 0.7971490384615385,
+      "ber_ci95": [
+        0.7959243293978133,
+        0.7983682596634649
+      ],
+      "evm_percent": 186.54946652321854,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -22.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 20,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 332360,
+      "ber": 0.7989423076923077,
+      "ber_ci95": [
+        0.7977216276776488,
+        0.8001574667263877
+      ],
+      "evm_percent": 186.15606685717756,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -26.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 24,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 333032,
+      "ber": 0.8005576923076924,
+      "ber_ci95": [
+        0.7993406741543059,
+        0.8017691596469605
+      ],
+      "evm_percent": 186.0021059305344,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -30.35969934756462,
+      "cp_sufficient": true,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / no EQ",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "none",
+      "snr_db": 28,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 333425,
+      "ber": 0.8015024038461539,
+      "ber_ci95": [
+        0.8002875416090405,
+        0.8027116978218558
+      ],
+      "evm_percent": 185.94259893792227,
+      "payload_bits_per_sample": 1.2987012987012987,
+      "channel_nmse_db": -34.359699347564614,
+      "cp_sufficient": true,
+      "sample_snr_db": 27.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 0,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 274942,
+      "ber": 0.3304591346153846,
+      "ber_ci95": [
+        0.32944919246864185,
+        0.331470642342045
+      ],
+      "evm_percent": 360.4314075525684,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -6.359699347564626,
+      "cp_sufficient": true,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 4,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 205413,
+      "ber": 0.246890625,
+      "ber_ci95": [
+        0.24596524739716966,
+        0.24781833987386861
+      ],
+      "evm_percent": 297.41962705992506,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -10.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 8,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 132335,
+      "ber": 0.1590564903846154,
+      "ber_ci95": [
+        0.1582722041590178,
+        0.15984392496214864
+      ],
+      "evm_percent": 87.85117863902916,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -14.359699347564627,
+      "cp_sufficient": true,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 12,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 69764,
+      "ber": 0.08385096153846154,
+      "ber_ci95": [
+        0.08325732397170704,
+        0.08444844192255621
+      ],
+      "evm_percent": 47.13346633554163,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -18.359699347564625,
+      "cp_sufficient": true,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 16,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 29721,
+      "ber": 0.03572235576923077,
+      "ber_ci95": [
+        0.03532569237370825,
+        0.03612330641287116
+      ],
+      "evm_percent": 28.643436600079813,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -22.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 20,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 9347,
+      "ber": 0.011234375,
+      "ber_ci95": [
+        0.011010152591367884,
+        0.011463110784479313
+      ],
+      "evm_percent": 17.88096751516347,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -26.35969934756463,
+      "cp_sufficient": true,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 24,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 1610,
+      "ber": 0.0019350961538461538,
+      "ber_ci95": [
+        0.0018429364542525955,
+        0.002031855100998
+      ],
+      "evm_percent": 11.250469949166401,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -30.35969934756462,
+      "cp_sufficient": true,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "16-QAM multipath / training",
+    "config": {
+      "modulation": "16-QAM",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 28,
+      "cp": 16,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 832000,
+      "errors": 125,
+      "ber": 0.00015024038461538462,
+      "ber_ci95": [
+        0.00012611154358796125,
+        0.00017898495497581103
+      ],
+      "evm_percent": 7.095989171979909,
+      "payload_bits_per_sample": 2.5974025974025974,
+      "channel_nmse_db": -34.359699347564614,
+      "cp_sufficient": true,
+      "sample_snr_db": 27.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 0,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 100329,
+      "ber": 0.24117548076923076,
+      "ber_ci95": [
+        0.2398778885954916,
+        0.2424778530129276
+      ],
+      "evm_percent": 237.995848771138,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -6.474139782690646,
+      "cp_sufficient": false,
+      "sample_snr_db": -0.90176630349088
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 4,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 57422,
+      "ber": 0.13803365384615385,
+      "ber_ci95": [
+        0.13698880808987043,
+        0.13908518453500116
+      ],
+      "evm_percent": 169.40671829632203,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -10.445935371874729,
+      "cp_sufficient": false,
+      "sample_snr_db": 3.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 8,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 29116,
+      "ber": 0.06999038461538462,
+      "ber_ci95": [
+        0.06921905854443001,
+        0.07076965226795644
+      ],
+      "evm_percent": 86.55132893492113,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -14.39430833957731,
+      "cp_sufficient": false,
+      "sample_snr_db": 7.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 12,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 13556,
+      "ber": 0.03258653846153846,
+      "ber_ci95": [
+        0.032051296201454436,
+        0.03313041309173927
+      ],
+      "evm_percent": 57.00594028370405,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -18.295779491788416,
+      "cp_sufficient": false,
+      "sample_snr_db": 11.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 16,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 6934,
+      "ber": 0.01666826923076923,
+      "ber_ci95": [
+        0.016283666409837586,
+        0.017061798406486323
+      ],
+      "evm_percent": 41.659118017791904,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -22.10084497015655,
+      "cp_sufficient": false,
+      "sample_snr_db": 15.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 20,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 4932,
+      "ber": 0.01185576923076923,
+      "ber_ci95": [
+        0.011531337944556,
+        0.012189215750853783
+      ],
+      "evm_percent": 34.3147576365139,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -25.708937035660256,
+      "cp_sufficient": false,
+      "sample_snr_db": 19.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 24,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 4270,
+      "ber": 0.010264423076923077,
+      "ber_ci95": [
+        0.009962626612788681,
+        0.010575264164516632
+      ],
+      "evm_percent": 31.028275628346734,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -28.939471030416172,
+      "cp_sufficient": false,
+      "sample_snr_db": 23.09823369650912
+    }
+  },
+  {
+    "experiment": "QPSK multipath / CP 0",
+    "config": {
+      "modulation": "QPSK",
+      "channel": "multipath",
+      "equalizer": "training",
+      "snr_db": 28,
+      "cp": 0,
+      "symbols": 4000,
+      "seed": 42
+    },
+    "metrics": {
+      "bits": 416000,
+      "errors": 4060,
+      "ber": 0.009759615384615384,
+      "ber_ci95": [
+        0.009465373072303182,
+        0.010062911643367782
+      ],
+      "evm_percent": 29.622178983418785,
+      "payload_bits_per_sample": 1.6233766233766234,
+      "channel_nmse_db": -31.548739090392623,
+      "cp_sufficient": false,
+      "sample_snr_db": 27.09823369650912
+    }
+  }
+]
